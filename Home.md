@@ -16,5 +16,8 @@
 3.
 4.
 
-## На проект располагается по [адресу](https://t.me/NurseryCatDogBot).
+Наш проект располагается по [адресу](https://t.me/NurseryCatDogBot).
+P.S. Мы работаем ради них: 
+![изображение_2023-10-21_231313733](https://github.com/IvanKozl/NurseryPetBot/assets/134092574/6f01f4fe-9323-40ba-9503-6ac70c03234a)
+
 
